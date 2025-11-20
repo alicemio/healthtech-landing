@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="container-px mx-auto max-w-content">
         <div className="grid gap-10 md:grid-cols-2 items-center">
           <div className="space-y-5">
-            <div className="eyebrow">For modern clinics</div>
+            <div className="eyebrow">Medical Staffing</div>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tight" style={{ fontFamily: 'var(--font-poppins)' }}>
               Start Your Career Path in the U.S
             </h1>

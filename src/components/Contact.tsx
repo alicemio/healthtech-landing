@@ -37,7 +37,7 @@ export default function Contact() {
               We&apos;d love to hear from you
             </h2>
             <p className="mt-3 text-muted max-w-[58ch]">
-              Tell us a bit about your practice and goals. Our team will reach out within one business day.
+              Tell us a bit about your goals and our team will reach out.
             </p>
           </div>
           <form
