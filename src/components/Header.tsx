@@ -24,6 +24,7 @@ export default function Header() {
           <nav className="hidden md:flex items-center gap-8 text-sm text-muted">
             <Link href="#services" className="hover:text-foreground">Services</Link>
             <Link href="#how" className="hover:text-foreground">How it works</Link>
+            <Link href="/jobs" className="hover:text-foreground">Browse Jobs</Link>
             <Link href="#faq" className="hover:text-foreground">FAQ</Link>
             <Link href="#contact" className="hover:text-foreground">Contact Us</Link>
           </nav>
@@ -62,6 +63,7 @@ export default function Header() {
             <nav className="grid gap-2 text-sm">
               <Link href="#services" className="px-2 py-2 rounded hover:bg-surface">Services</Link>
               <Link href="#how" className="px-2 py-2 rounded hover:bg-surface">How it works</Link>
+              <Link href="/jobs" className="px-2 py-2 rounded hover:bg-surface">Browse Jobs</Link>
               <Link href="#faq" className="px-2 py-2 rounded hover:bg-surface">FAQ</Link>
               <Link href="#contact" className="px-2 py-2 rounded hover:bg-surface">Contact Us</Link>
               <Link href="/application" className="px-2 py-2 rounded bg-[#017399] text-white hover:bg-[#017399]/90">Get started</Link>

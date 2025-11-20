@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -14,17 +15,18 @@ export default function Hero() {
               Connecting healthcare professionals with exceptional opportunities in the US.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 pt-2">
-              <a
-                href="#cta"
+              <Link
+                href="/application"
                 className="inline-flex items-center justify-center px-5 py-3 rounded-md bg-[#017399] text-white font-semibold hover:bg-[#017399]/90"
               >
                 Get started
-              </a>
-            </div>
-            <div className="flex items-center gap-6 pt-4 text-xs text-muted">
-              <span>HIPAA-ready</span>
-              <span>Encryption at rest + in transit</span>
-              <span>99.9% uptime</span>
+              </Link>
+              <Link
+                href="/jobs"
+                className="inline-flex items-center justify-center px-5 py-3 rounded-md border-2 border-[#017399] text-[#017399] bg-white font-semibold hover:bg-[#017399]/10 transition-colors"
+              >
+                Browse jobs
+              </Link>
             </div>
           </div>
           <div className="relative aspect-[4/3] md:aspect-[5/4] rounded-lg bg-surface border border-black/5 dark:border-white/10 overflow-hidden w-full max-w-[420px] sm:max-w-[480px] md:max-w-[540px] justify-self-center md:justify-self-end">

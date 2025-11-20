@@ -41,10 +41,11 @@ export default function Contact() {
             </p>
           </div>
           <form
-            className="p-6 rounded-lg border border-black/5 dark:border-white/10 bg-surface grid gap-4"
+            className="p-6 rounded-lg bg-surface grid gap-4"
+            style={{ border: '0.5px solid #E5E7EB' }}
             onSubmit={handleSubmit}
           >
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid gap-4 lg:grid-cols-2">
               <div className="grid gap-1">
                 <label htmlFor="name" className="text-sm font-medium" style={{ fontFamily: 'var(--font-poppins)' }}>Full name</label>
                 <input
@@ -57,7 +58,7 @@ export default function Contact() {
                 />
               </div>
               <div className="grid gap-1">
-                <label htmlFor="email" className="text-sm font-medium" style={{ fontFamily: 'var(--font-poppins)' }}>Work email</label>
+                <label htmlFor="email" className="text-sm font-medium" style={{ fontFamily: 'var(--font-poppins)' }}>Email</label>
                 <input
                   id="email"
                   name="email"
@@ -68,9 +69,9 @@ export default function Contact() {
                 />
               </div>
             </div>
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid gap-4 lg:grid-cols-2">
               <div className="grid gap-1">
-                <label htmlFor="company" className="text-sm font-medium" style={{ fontFamily: 'var(--font-poppins)' }}>Organization</label>
+                <label htmlFor="company" className="text-sm font-medium" style={{ fontFamily: 'var(--font-poppins)' }}>Organization (optional)</label>
                 <input
                   id="company"
                   name="company"

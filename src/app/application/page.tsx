@@ -104,7 +104,7 @@ export default function ApplicationPage() {
 
           <form onSubmit={handleSubmit} className="space-y-12">
             {/* Personal Information */}
-            <section className="bg-surface rounded-xl p-8 border border-black/5 dark:border-white/10">
+            <section className="bg-surface rounded-xl p-8" style={{ border: '0.5px solid #E5E7EB' }}>
               <h2 className="text-2xl font-semibold mb-6" style={{ fontFamily: 'var(--font-poppins)' }}>
                 Personal Information
               </h2>
@@ -155,7 +155,7 @@ export default function ApplicationPage() {
             </section>
 
             {/* Contact Information */}
-            <section className="bg-surface rounded-xl p-8 border border-black/5 dark:border-white/10">
+            <section className="bg-surface rounded-xl p-8" style={{ border: '0.5px solid #E5E7EB' }}>
               <h2 className="text-2xl font-semibold mb-6" style={{ fontFamily: 'var(--font-poppins)' }}>
                 Contact Information
               </h2>
@@ -244,7 +244,7 @@ export default function ApplicationPage() {
             </section>
 
             {/* Background Information */}
-            <section className="bg-surface rounded-xl p-8 border border-black/5 dark:border-white/10">
+            <section className="bg-surface rounded-xl p-8" style={{ border: '0.5px solid #E5E7EB' }}>
               <h2 className="text-2xl font-semibold mb-6" style={{ fontFamily: 'var(--font-poppins)' }}>
                 Background Information
               </h2>

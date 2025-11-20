@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function CTA() {
   return (
     <section className="section-y" id="cta">
@@ -12,11 +14,12 @@ export default function CTA() {
                 Connect with a dedicated professional who understands your journey. Together, we&apos;ll explore your options and help you take the next step in your nursing career.
               </p>
             </div>
-            <button
-              className="h-11 rounded-md px-5 bg-white text-brand font-semibold hover:bg-white/90"
+            <Link
+              href="/application"
+              className="inline-flex items-center justify-center h-11 rounded-md px-5 bg-white text-brand font-semibold hover:bg-white/90"
             >
               Get started
-            </button>
+            </Link>
           </div>
         </div>
       </div>

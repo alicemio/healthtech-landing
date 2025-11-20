@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function JobsSection() {
   return (
@@ -11,20 +12,21 @@ export default function JobsSection() {
             Connect with healthcare professionals and find the perfect match for your career or staffing needs.
           </p>
         </div>
-        <div className="mt-10 grid gap-6 sm:grid-cols-2">
+        <div className="mt-10 flex justify-center">
         {/* Find Jobs Card */}
-        <div className="p-8 rounded-xl border border-black/5 dark:border-white/10 bg-surface hover:shadow-lg transition-shadow flex flex-col h-full">
-          <div className="h-64 w-full rounded-lg overflow-hidden mb-6">
+        <div className="rounded-xl border border-black/5 dark:border-white/10 bg-surface hover:shadow-lg transition-shadow flex flex-col sm:flex-row max-w-6xl w-full overflow-hidden">
+          <div className="sm:w-1/2 h-64 sm:h-auto">
             <Image
               src="https://workforce.ahu.edu/wp-content/uploads/2022/12/woman_young_sterile_processing_technician_cleaning_medical_supplies-scaled-1-1536x1024-1.webp"
               alt="Young sterile processing technician cleaning medical supplies"
-              width={400}
-              height={256}
+              width={600}
+              height={400}
               className="object-cover w-full h-full"
             />
           </div>
-            <h3 className="text-xl font-semibold mb-3" style={{ fontFamily: 'var(--font-poppins)' }}>Find Jobs</h3>
-            <p className="text-muted mb-6 flex-grow">
+          <div className="pt-6 pl-10 pr-8 pb-8 sm:w-1/2 flex flex-col">
+            <h3 className="font-semibold mb-3 text-xl" style={{ fontFamily: 'var(--font-poppins)' }}>Find Jobs</h3>
+            <p className="text-muted mb-6">
               Discover healthcare opportunities that match your skills and career goals. Browse positions from top healthcare facilities.
             </p>
             <div className="space-y-3 mb-6">
@@ -45,48 +47,11 @@ export default function JobsSection() {
                 Competitive compensation packages
               </div>
             </div>
-            <button className="w-full h-11 rounded-md bg-brand text-white font-semibold hover:bg-brand/90 transition-colors">
+            <Link href="/jobs" className="w-full sm:w-auto px-8 h-11 rounded-md bg-[#017399] text-white font-semibold hover:bg-[#017399]/90 transition-colors flex items-center justify-center">
               Browse Jobs
-            </button>
+            </Link>
           </div>
-
-          {/* Hire Healthcare Professionals Card */}
-          <div className="p-8 rounded-xl border border-black/5 dark:border-white/10 bg-surface hover:shadow-lg transition-shadow flex flex-col h-full">
-            <div className="h-64 w-full rounded-lg overflow-hidden mb-6">
-              <Image
-                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-                alt="Healthcare professional using laptop with stethoscope nearby"
-                width={400}
-                height={256}
-                className="object-cover w-full h-full"
-              />
-            </div>
-            <h3 className="text-xl font-semibold mb-3" style={{ fontFamily: 'var(--font-poppins)' }}>Hire Healthcare Professionals</h3>
-            <p className="text-muted mb-6 flex-grow">
-              Find qualified healthcare professionals to join your team. Access a network of skilled LPNs and Sterile Processing Technicians ready to make a difference.
-            </p>
-            <div className="space-y-3 mb-6">
-              <div className="flex items-center text-base text-muted">
-                <span className="w-2 h-2 bg-brand rounded-full mr-3"></span>
-                <span><strong>Licensed Practical Nurses</strong></span>
-              </div>
-              <div className="flex items-center text-base text-muted">
-                <span className="w-2 h-2 bg-brand rounded-full mr-3"></span>
-                <span><strong>Travel Sterile Processing Technicians</strong></span>
-              </div>
-              <div className="flex items-center text-base text-muted">
-                <span className="w-2 h-2 bg-brand rounded-full mr-3"></span>
-                Pre-screened and verified candidates
-              </div>
-              <div className="flex items-center text-base text-muted">
-                <span className="w-2 h-2 bg-brand rounded-full mr-3"></span>
-                Quick placement process
-              </div>
-            </div>
-            <button className="w-full h-11 rounded-md bg-brand text-white font-semibold hover:bg-brand/90 transition-colors">
-              Post Job
-            </button>
-          </div>
+        </div>
         </div>
       </div>
     </section>
